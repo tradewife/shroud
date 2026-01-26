@@ -1,0 +1,18 @@
+[package]
+name = "shroud_vault"
+version = "0.1.0"
+description = "Shroud vault program"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "shroud_vault"
+
+[features]
+no-entrypoint = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "0.31.1"
+anchor-spl = "0.31.1"

@@ -1,0 +1,6 @@
+[package]
+name = "shroud_auth"
+type = "bin"
+authors = ["shroud"]
+
+[dependencies]

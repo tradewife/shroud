@@ -1,0 +1,6 @@
+[package]
+name = "shroud_risk"
+type = "bin"
+authors = ["shroud"]
+
+[dependencies]
